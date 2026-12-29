@@ -1,6 +1,6 @@
 # Atelier Artiste — trilingual website showcase
 
-A generic version of a real artist portfolio project by Ouma Leduc, developed with AI assistance. The public client site is separate from this repository.
+A generic version of a real artist portfolio project by Ouma Leduc, developed with AI assistance. The public client site is separate from this repository: [Tania Fuenzalida Diaz — live website](https://tania-fuenzalida-diaz.art/).
 
 ## Local setup
 
